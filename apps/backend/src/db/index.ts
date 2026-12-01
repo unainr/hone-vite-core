@@ -7,4 +7,5 @@ export const getDb = (databaseUrl: string) => {
 }
 
 
-export type Db = ReturnType<typeof getDb>;
+export type Db = ReturnType<typeof getDb>
+
